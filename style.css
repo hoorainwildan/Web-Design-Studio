@@ -1,0 +1,94 @@
+body{
+  margin: 0;
+ font-family: Arial, sans-serif;
+}
+
+.hero{
+  position: relative;
+  height: 140vh;
+}
+
+.layer{
+  position: absolute;
+}
+
+.bg{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  filter: brightness(0.45);
+}
+
+
+.box{
+  width: 260px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+
+.box1{
+  top: 15%;
+  left: 15%;
+  z-index: 2;
+  transform: rotate(-8deg);
+}
+
+.box2{
+  top: 28%;
+  right: 12%;
+  z-index: 3;
+  transform: rotate(6deg);
+}
+
+
+.box3{
+  top: 45%;
+  left: 32%;
+  z-index: 4;
+  transform: rotate(-4deg);
+}
+
+
+.box4{
+  top: 65%;
+  right: 20%;
+  z-index: 5;
+  transform: rotate(8deg);
+}
+
+.card{
+  top: 38%;
+  left: 40%;
+  z-index: 6;
+  background: white;
+  padding: 35px;
+  width: 360px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+}
+
+.card h1{
+  margin: 0 0 10px;
+  color: rgb(2, 2, 68);
+}
+
+.card p{
+  margin: 0;
+  color: rgb(39, 132, 219);
+}
+
+.box{
+  transition: 
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+
+.box:hover{
+  transform: translateY(-15px) rotate(0deg);
+  box-shadow: 0 35px 70px rgba(0,0,0,0.7);
+  z-index: 10; 
+}
